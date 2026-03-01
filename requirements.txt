@@ -1,0 +1,8 @@
+ultralytics==8.3.0
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+opencv-python
+numpy
+torch
